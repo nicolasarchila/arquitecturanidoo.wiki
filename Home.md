@@ -1,3 +1,3 @@
 # Arquitectos G4
 
-Nuestra presentación del Sptint 0 ### AQUI
+Nuestra presentación del Sptint 0  ### [AQUI](https://github.com/nicolasarchila/arquitecturanidoo/blob/master/Documentacion/Sprint%200/Trabajo%20Grupal%20G4%20Sprint%200.pptx)
