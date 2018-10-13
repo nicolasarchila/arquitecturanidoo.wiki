@@ -2,28 +2,28 @@
 
 ### Estilo Utilizado
 
-![Estilo Escalabilidad](https://imgur.com/a/1XsSnQg)
+[[/images/sprint2/EstiloEscalabilidad.png|Estilo Escalabilidad]]
 
 ### Tácticas utilizadas
 
-![Estilo Escalabilidad](https://drive.google.com/file/d/1tQa460quseMn0F5D4_46HWXHd7vSWRCs/view?usp=sharing)
+[[/images/sprint2/TacticaEscalabilidad.png|Táctica Escalabilidad]]
 
 ### Modelo Funcional (D. componente)
 
-![Estilo Escalabilidad](https://drive.google.com/file/d/1tQa460quseMn0F5D4_46HWXHd7vSWRCs/view?usp=sharing)
+[[/images/sprint2/DiagramaComponente.png|Diagrama Componente]]
 
 ### Modelo Información (D. Secuencia)
 
-![Estilo Escalabilidad](https://drive.google.com/file/d/1tQa460quseMn0F5D4_46HWXHd7vSWRCs/view?usp=sharing)
+[[/images/sprint2/DiagramaInformacion.png|Diagrama Informacion]]
 
 ### Modelo Red
 
-![Estilo Escalabilidad](https://drive.google.com/file/d/1tQa460quseMn0F5D4_46HWXHd7vSWRCs/view?usp=sharing)
+[[/images/sprint2/DiagramaRed.png|Diagrama Red]]
 
 ### Modelo Despliegue
 
-![Estilo Escalabilidad](https://drive.google.com/file/d/1tQa460quseMn0F5D4_46HWXHd7vSWRCs/view?usp=sharing)
+[[/images/sprint2/DiagramaDespliegue.png|Diagrama Despliegue]]
 
 ### Modelo Rendimiento
 
-![Estilo Escalabilidad](https://drive.google.com/file/d/1tQa460quseMn0F5D4_46HWXHd7vSWRCs/view?usp=sharing)
+[[/images/sprint2/DiagramaRendimiento.png|Diagrama Rendimiento]]
