@@ -1,19 +1,18 @@
 # Wiki - Nidoo
 
-## Grupo 4
-
-* David Uriel Rodríguez Cárdenas ​
-* Nicolás Ricardo Archila Gómez ​
-* Fabio Enrique Bolívar Muñoz ​
-* Armando Acosta Guerrero ​
-
 En este espacio se encontrará la documentación de la arquitectura de software propuesta para el servicio Nidoo.
 
 **Menú de navegación --->**
 
-### Presentación Sprint 0 [AQUI](https://github.com/nicolasarchila/arquitecturanidoo/blob/master/Documentacion/Sprint%200/Trabajo%20Grupal%20Sprint%200.pdf)
+## Miembros del grupo 4
 
-### Video
-[Parte 1](https://github.com/nicolasarchila/arquitecturanidoo/blob/master/Documentacion/Sprint%200/Parte1.mp4)
+| Miembro  | 
+| ------------- |
+| David Uriel Rodríguez Cárdenas |
+| Nicolás Ricardo Archila Gómez |
+| Fabio Enrique Bolívar Muñoz |
+| Armando Acosta Guerrero |
 
-[Parte 2](https://github.com/nicolasarchila/arquitecturanidoo/blob/master/Documentacion/Sprint%200/Parte2.mp4)
+## Alcance
+
+El alcance del desarrollo de esta arquitectura es estar en un modelo por horas en menos de 12 meses. Se va a empezar a entrar a otras ciudades durante este tiempo. Se cuenta con recursos de desarrollo que mantienen y actualizan la plataforma.
