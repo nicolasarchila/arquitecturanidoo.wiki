@@ -2,10 +2,10 @@
 
 ## Arquitectos Grupo 4
 
-David Uriel Rodríguez Cárdenas ​
-Nicolás Ricardo Archila Gómez ​
-Fabio Enrique Bolívar Muñoz ​
-Armando Acosta Guerrero ​
+* David Uriel Rodríguez Cárdenas ​
+* Nicolás Ricardo Archila Gómez ​
+* Fabio Enrique Bolívar Muñoz ​
+* Armando Acosta Guerrero ​
 
 En este espacio se encontrará la documentación de la arquitectura de software propuesta para el servicio Nidoo.
 
