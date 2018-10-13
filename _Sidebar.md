@@ -15,7 +15,7 @@ ASRs
 
 ### Sprints
 
-Sprint 0 - 
+Sprint 0 - Visión de Arquitectura
 
 Sprint 1 - Latencia
 
