@@ -32,7 +32,7 @@ ASRs
 
 [Sprint 2 - Escalabilidad](https://github.com/nicolasarchila/arquitecturanidoo/wiki/Sprint-2---Escalabilidad)
 
-* [Vistas de Arquitectura](https://github.com/nicolasarchila/arquitecturanidoo/wiki)
+* [Vistas de Arquitectura](https://github.com/nicolasarchila/arquitecturanidoo/wiki/Sprint-2---Vistas-de-Arquitectura)
 * [Experimento](https://github.com/nicolasarchila/arquitecturanidoo/wiki)
 * [Retrospectiva del Sprint 2](https://github.com/nicolasarchila/arquitecturanidoo/wiki)
 
