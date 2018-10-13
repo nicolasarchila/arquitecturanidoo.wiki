@@ -2,7 +2,7 @@
 
 ### Estilo Utilizado
 
-![Estilo Escalabilidad](https://drive.google.com/file/d/1tQa460quseMn0F5D4_46HWXHd7vSWRCs/view?usp=sharing)
+![Estilo Escalabilidad](https://imgur.com/a/1XsSnQg)
 
 ### Tácticas utilizadas
 
