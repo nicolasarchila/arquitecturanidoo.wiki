@@ -15,10 +15,10 @@ ASRs
 * Clasificación por atributo
 
 **Diseño de arquitectura**
-* [Vista Funcional](https://github.com/MISO-4206/201810-Grupo-1/wiki/Vista-Funcional)
-* [Vista de Información](https://github.com/MISO-4206/201810-Grupo-1/wiki/Vista-de-Informaci%C3%B3n)
-* [Vista de Asignación](https://github.com/MISO-4206/201810-Grupo-1/wiki/Vista-de-Asignaci%C3%B3n)
-* [Vista de Concurrencia](https://github.com/MISO-4206/201810-Grupo-1/wiki/Vista-de-Concurrencia)
+* [Vista Funcional](https://github.com/nicolasarchila/arquitecturanidoo/wiki/Vista-Funcional)
+* [Vista de Información]((https://github.com/nicolasarchila/arquitecturanidoo/wiki/Vista-de-Informaci%C3%B3n)
+* [Vista de Asignación]((https://github.com/nicolasarchila/arquitecturanidoo/wiki/Vista-de-Asignaci%C3%B3n)
+* [Vista de Concurrencia]((https://github.com/nicolasarchila/arquitecturanidoo/wiki/Vista-de-Concurrencia)
 
 ### Sprints
 

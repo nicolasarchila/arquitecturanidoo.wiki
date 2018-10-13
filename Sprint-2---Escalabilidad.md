@@ -14,13 +14,12 @@
 
 ## Vistas de Arquitectura
 
-    Vistas
+* [Vistas](https://github.com/nicolasarchila/arquitecturanidoo/wiki/Sprint-2---Vistas-de-Arquitectura)
 
 ## Experimentación
 
-    Diseño y Resultado
+* [Diseño y Resultado](https://github.com/nicolasarchila/arquitecturanidoo/wiki/Experimento-Sprint-2)
 
 ## Retrospectiva
 
-    Retrospectiva del Sprint2
-
+* [Retrospectiva del Sprint2](https://github.com/nicolasarchila/arquitecturanidoo/wiki/Retrospectiva-Sprint-2)
