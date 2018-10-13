@@ -22,7 +22,7 @@ ASRs
 * [Clasificación de ASRs](https://github.com/nicolasarchila/arquitecturanidoo/wiki)
 * [Restricciones](https://github.com/nicolasarchila/arquitecturanidoo/wiki)
 * [Vistas de Arquitetura](https://github.com/nicolasarchila/arquitecturanidoo/wiki)
-* [Retrospectiva del Sprint 0](https://github.com/nicolasarchila/arquitecturanidoo/wiki)
+* [Retrospectiva del Sprint 0](https://github.com/nicolasarchila/arquitecturanidoo/wiki/Retrospectiva-Sprint-0)
 
 [Sprint 1 - Latencia](https://github.com/nicolasarchila/arquitecturanidoo/wiki/Sprint-0---Visi%C3%B3n-de-Arquitectura)
 
