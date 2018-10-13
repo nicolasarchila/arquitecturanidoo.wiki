@@ -1,6 +1,6 @@
 # Wiki - Nidoo
 
-## Arquitectos Grupo 4
+## Grupo 4
 
 * David Uriel Rodríguez Cárdenas ​
 * Nicolás Ricardo Archila Gómez ​
