@@ -1,1 +1,1 @@
-[Inicio](https://github.com/nicolasarchila/arquitecturanidoo/wiki)
+[Volver al sprint 0](https://github.com/nicolasarchila/arquitecturanidoo/wiki/Sprint-0---Visión-de-Arquitectura)
