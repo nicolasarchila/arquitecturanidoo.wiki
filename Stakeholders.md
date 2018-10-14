@@ -15,7 +15,7 @@
 ## Usuario no inscrito
 * Director de gestiones y cobranzas
 * Propietario de parqueadero
-## Gerente de proyecto](https://github.com/nicolasarchila/arquitecturanidoo/wiki/Stakeholder-Gerente-de-Proyecto)
+## [Gerente de proyecto](https://github.com/nicolasarchila/arquitecturanidoo/wiki/Stakeholder-Gerente-de-Proyecto)
 * Ingeniera de sistemas
 * Administradora
 * Usuario individual
