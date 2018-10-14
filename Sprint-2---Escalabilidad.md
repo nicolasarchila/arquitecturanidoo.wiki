@@ -1,4 +1,4 @@
-[Volver al sprint 2](https://github.com/nicolasarchila/arquitecturanidoo/wiki/Sprint-2---Escalabilidad)
+[Inicio](https://github.com/nicolasarchila/arquitecturanidoo/wiki)
 
 ## ASRs Escalabilidad:
 
