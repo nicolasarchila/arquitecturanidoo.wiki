@@ -1,5 +1,11 @@
 [Volver a Stakeholders](https://github.com/nicolasarchila/arquitecturanidoo/wiki/Stakeholders)
 
+* Ingeniera de sistemas
+* Administradora
+* Usuario individual
+* Comerciante
+* Tiene un espacio de parqueo en la oficina y que no lo utiliza porque vendió su automóvil
+
 # Datos Personales
 
 | Nombre | Enna Rodríguez |
