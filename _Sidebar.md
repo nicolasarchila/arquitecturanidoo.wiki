@@ -4,7 +4,7 @@
 
 ### Documento de arquitectura
 
-Stakeholders
+[Stakeholders](https://github.com/nicolasarchila/arquitecturanidoo/wiki/Stakeholders)
 
 Restricciones
 
