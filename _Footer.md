@@ -1,1 +1,1 @@
-_** MISO 4206 - Arquitecturas de Software Ágiles 201820 - Grupo 4 **_
+_MISO 4206 - Arquitecturas de Software Ágiles 201820 - Grupo 4_
