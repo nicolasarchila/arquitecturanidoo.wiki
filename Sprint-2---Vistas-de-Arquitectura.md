@@ -1,12 +1,16 @@
 [Volver al sprint 2](https://github.com/nicolasarchila/arquitecturanidoo/wiki/Sprint-2---Escalabilidad)
 
-### Estilo Utilizado
+# Explicación del diseño
+
+## Estilo Utilizado
 
 [[/images/sprint2/EstiloEscalabilidad.png|Estilo Escalabilidad]]
 
-### Tácticas utilizadas
+## Tácticas utilizadas
 
 [[/images/sprint2/TacticaEscalabilidad.png|Táctica Escalabilidad]]
+
+## Vistas y modelos
 
 ### Modelo Funcional (D. componente)
 
