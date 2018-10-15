@@ -20,7 +20,7 @@ Se seleccionó el estilo de arquitectura LMAX debido a su utilidad para procesar
 
 3.	**Minimizar el uso de recursos compartidos**
 
-    En lo posible se hace uso de servicios externos. Para evitar que se sature el servidor principal, se va a manejar la autenticación por medio de un servicio externo.
+    En lo posible se hace uso de servicios externos. Para evitar que se sature el servidor principal, se va a implementar la autenticación mediante un servicio externo. 
 
 ## Modelos y vistas diseñadas durante este sprint
 
