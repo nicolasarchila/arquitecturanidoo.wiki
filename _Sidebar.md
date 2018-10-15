@@ -24,24 +24,24 @@ ASRs
 
 [Sprint 0 - Visión de Arquitectura](https://github.com/nicolasarchila/arquitecturanidoo/wiki/Sprint-0---Visi%C3%B3n-de-Arquitectura)
 
-* ASRs
+* [ASRs](https://github.com/nicolasarchila/arquitecturanidoo/wiki/ASR)
 * Priorización de ASRs
 * Clasificación de ASRs
 * Restricciones
 * [Vistas de Arquitetura](https://github.com/nicolasarchila/arquitecturanidoo/wiki/Sprint-0---Vistas-de-Arquitectura)
-* [Retrospectiva del Sprint 0](https://github.com/nicolasarchila/arquitecturanidoo/wiki/Retrospectiva-Sprint-0)
+* [Retrospectiva Sprint 0](https://github.com/nicolasarchila/arquitecturanidoo/wiki/Retrospectiva-Sprint-0)
 
 [Sprint 1 - Latencia](https://github.com/nicolasarchila/arquitecturanidoo/wiki/Sprint-1---Latencia)
 
 * [Vistas de Arquitectura](https://github.com/nicolasarchila/arquitecturanidoo/wiki/Sprint-1---Vistas-de-Arquitectura)
 * [Experimento](https://github.com/nicolasarchila/arquitecturanidoo/wiki/Experimento-Sprint-1)
-* [Retrospectiva del Sprint 1](https://github.com/nicolasarchila/arquitecturanidoo/wiki/Retrospectiva-Sprint-1)
+* [Retrospectiva Sprint 1](https://github.com/nicolasarchila/arquitecturanidoo/wiki/Retrospectiva-Sprint-1)
 
 [Sprint 2 - Escalabilidad](https://github.com/nicolasarchila/arquitecturanidoo/wiki/Sprint-2---Escalabilidad)
 
 * [Vistas de Arquitectura](https://github.com/nicolasarchila/arquitecturanidoo/wiki/Sprint-2---Vistas-de-Arquitectura)
 * [Experimento](https://github.com/nicolasarchila/arquitecturanidoo/wiki/Experimento-Sprint-2)
-* [Retrospectiva del Sprint 2](https://github.com/nicolasarchila/arquitecturanidoo/wiki/Retrospectiva-Sprint-2)
+* [Retrospectiva Sprint 2](https://github.com/nicolasarchila/arquitecturanidoo/wiki/Retrospectiva-Sprint-2)
 
 [Sprint 3 - Disponibilidad](https://github.com/nicolasarchila/arquitecturanidoo/wiki/Sprint-3---Disponibilidad)
 
