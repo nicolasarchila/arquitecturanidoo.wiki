@@ -25,8 +25,8 @@ Restricciones
 [Sprint 0 - Visión de Arquitectura](https://github.com/nicolasarchila/arquitecturanidoo/wiki/Sprint-0---Visi%C3%B3n-de-Arquitectura)
 
 * [ASRs](https://github.com/nicolasarchila/arquitecturanidoo/wiki/ASR)
-* Priorización de ASRs
-* Clasificación de ASRs
+    * Priorización de ASRs
+    * Clasificación de ASRs
 * Restricciones
 * [Vistas de Arquitetura](https://github.com/nicolasarchila/arquitecturanidoo/wiki/Sprint-0---Vistas-de-Arquitectura)
 * [Retrospectiva Sprint 0](https://github.com/nicolasarchila/arquitecturanidoo/wiki/Retrospectiva-Sprint-0)
