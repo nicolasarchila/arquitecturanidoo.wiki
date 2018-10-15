@@ -10,7 +10,7 @@ Restricciones
 
 [ASRs](https://github.com/nicolasarchila/arquitecturanidoo/wiki/ASR)
 
-* Priorización
+* [Priorización](https://github.com/nicolasarchila/arquitecturanidoo/wiki/Priorizaci%C3%B3n)
 
 * Clasificación por atributo
 
