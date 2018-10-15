@@ -25,12 +25,15 @@
 
 # Priorización de ASRs - Disponibilidad
 
-| | Prioridad Stakeholders (Qué tan importante es para el grupo de stakeholders) A,M,B | Prioridad Arquitectos ( Que tanta dificultad tiene para los arquitectos lograr el ASR) A,M,B | Decisión
-| ------------- | :-------------: | :-------------: |:-------------: |:-------------: |
+| | Prioridad Stakeholders | Prioridad Arquitectos | Decisión
+| ------------- | :-------------: | :-------------: |:-------------: |
 [HU-D1](https://tree.taiga.io/project/durodriguez-arquitectura-nidoo/us/6?milestone=206062)   |10 |7  |2
 [HU-D2](https://tree.taiga.io/project/durodriguez-arquitectura-nidoo/us/7?milestone=206062)   |9  |5  |1
 [HU-D3](https://tree.taiga.io/project/durodriguez-arquitectura-nidoo/us/8?milestone=206062)   |5  |4  |3
 [HU-D4](https://tree.taiga.io/project/durodriguez-arquitectura-nidoo/us/9?milestone=206062)   |4  |4  |4
 [HU-D5](https://tree.taiga.io/project/durodriguez-arquitectura-nidoo/us/10?milestone=206062)   |4  |5  |5
+
+* **Prioridad Stakeholders:** Qué tan importante es para el grupo de stakeholders
+* **Prioridad Arquitectos:** Que tanta dificultad tiene para los arquitectos lograr el ASR
 
 Seleccionado debido a la combinación de prioridad Alta (8 - 10) para los Stakeholders y Media (4 - 7) o Baja (1 – 3) para los arquitectos, de manera que se pueden enfocar los esfuerzos en temas de gran importancia para los Stakeholders y que la empresa está en la capacidad de cumplir sin tener un alto riesgo.
