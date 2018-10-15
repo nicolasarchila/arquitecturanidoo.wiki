@@ -16,16 +16,16 @@
 
 ## ASRs Disponibilidad:
 
-* ASR-D1 - Consulta de parqueaderos
-* ASR-D2 - Solicitud de reserva de parqueadero
-* ASR-D3 - Concurrencia de solicitudes a un mismo parqueadero
-* ASR-D4 - Consulta de usuarios inscritos por cliente corporativo
-* ASR-D5 - Concurrencia en inicio de sesión para cargas elevadas
+* [ASR-D1 - Respuesta de búsqueda de parqueadero](https://tree.taiga.io/project/durodriguez-arquitectura-nidoo/us/6?milestone=206062)
+* [ASR-D2 - Aviso de autorización para tomar un parqueadero](https://tree.taiga.io/project/durodriguez-arquitectura-nidoo/us/7?milestone=206062)
+* [ASR-D3 - Solicitud de inscripción a servicio](https://tree.taiga.io/project/durodriguez-arquitectura-nidoo/us/8?milestone=206062)
+* [ASR-D4 - Solicitud de inscripción al servicio (usuario corporativo)](https://tree.taiga.io/project/durodriguez-arquitectura-nidoo/us/9?milestone=206062)
+* [ASR-D5 - Registro de sitios de parqueo](https://tree.taiga.io/project/durodriguez-arquitectura-nidoo/us/10?milestone=206062)
 
 ## ASRs Seguridad:
 
-* ASR-S1 - Consulta de parqueaderos
-* ASR-S2 - Solicitud de reserva de parqueadero
-* ASR-S3 - Concurrencia de solicitudes a un mismo parqueadero
-* ASR-S4 - Consulta de usuarios inscritos por cliente corporativo
-* ASR-S5 - Concurrencia en inicio de sesión para cargas elevadas
+* [ASR-S1 - Prevención de eliminación de registros no autorizada ](https://tree.taiga.io/project/durodriguez-arquitectura-nidoo/us/16?milestone=206063)
+* [ASR-S2 - Inscripción exitosa](https://tree.taiga.io/project/durodriguez-arquitectura-nidoo/us/17?milestone=206063)
+* [ASR-S3 - Cambio de contraseña](https://tree.taiga.io/project/durodriguez-arquitectura-nidoo/us/18?milestone=206063)
+* [ASR-S4 - Implementación protocolo Https](https://tree.taiga.io/project/durodriguez-arquitectura-nidoo/us/19?milestone=206063)
+* [ASR-S5 - Log de inicios de sesión](https://tree.taiga.io/project/durodriguez-arquitectura-nidoo/us/20?milestone=206063)
