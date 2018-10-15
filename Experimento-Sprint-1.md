@@ -24,7 +24,7 @@ Se seleccionó el estilo de arquitectura LMAX debido a su utilidad para procesar
 
 ## Modelos y vistas diseñadas durante este sprint
 
-1.	Múltiples copias de procesamiento: Modelo de red
+1.	Múltiples copias de procesamiento: [Modelo de red](https://github.com/nicolasarchila/arquitecturanidoo/wiki/Sprint-1---Vistas-de-Arquitectura#modelo-de-red)
 2.	Incrementar recursos: 
     a.	vista despliegue: Modelo de aplicación y modelo de red. 
     b.	Vista de concurrencia: modelo de asignación de concurrencia
