@@ -1,4 +1,4 @@
-* [Menú ASRs](https://github.com/MISO-4206/201810-Grupo-1/wiki/ASR)
+[Inicio](https://github.com/nicolasarchila/arquitecturanidoo/wiki)
 
 # Priorización de Atributo de Calidad / Identificación de Riesgos
 
