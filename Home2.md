@@ -25,19 +25,18 @@ Balanceador de carga y múltiples copias de procesamiento
 Autenticación con balanceador de carga
 
 # Vistas
-Contexto
-Diagrama de contexto, Spring 0
+[Modelo de contexto](https://github.com/nicolasarchila/arquitecturanidoo/wiki/Sprint-0---Vistas-de-Arquitectura#modelo-de-contexto)
+
 Funcional
 
-Información: 
-Diagrama Armando del sprint 0 Dominio
+Información:
+[Modelo de Dominio](https://github.com/nicolasarchila/arquitecturanidoo/wiki/Sprint-0---Vistas-de-Arquitectura#modelo-de-dominio)
 
-Componente conector - Flujos de datos o diagramas de estados
+[Componente conector - Flujos de datos o diagramas de estados](https://github.com/nicolasarchila/arquitecturanidoo/wiki/Sprint-0---Vistas-de-Arquitectura#modelo-componente-conector)
 
-Concurrencia
-Diagrama de concurrencia
+[Modelo de Concurrencia](https://github.com/nicolasarchila/arquitecturanidoo/wiki/Sprint-1---Vistas-de-Arquitectura#vista-de-concurrencia-input-disruptor)
 
-Desarrollo (Mecanismo de pruebas, organización módular del software, procesamiento común, estandar de código)
+Desarrollo (Mecanismo de pruebas, organización módular del software, procesamiento común, estándar de código)
 
 Código 
 El código deberá ser hecho en java versión 1.8.
@@ -52,7 +51,6 @@ Estándares de programación
 -	Todo objeto que sea común para dos o más instancias de la aplicación deberá utilizar el patrón de diseño Singleton, esto con el fin de usar de manera eficiente la memoria RAM.
 -	Cada variable de texto deberá ser definida como StringBuilder y no como String, esto con el fin de no llenar la memoria innecesariamente.
 
-Despliegue 
-Diagrama de despliegue
+[Modelo de Despliegue](https://github.com/nicolasarchila/arquitecturanidoo/wiki/Sprint-1---Vistas-de-Arquitectura#modelo-de-despliegue)
 
 # Visión: Modelo de contexto, Modelo con componentes del sistema, Modelo de dominio, Modelo de despliegue
