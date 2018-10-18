@@ -22,4 +22,4 @@
 
 ## Retrospectiva
 
-* [Retrospectiva del Sprint2](https://github.com/nicolasarchila/arquitecturanidoo/wiki/Retrospectiva-Sprint-1)
+* [Retrospectiva del Sprint 1](https://github.com/nicolasarchila/arquitecturanidoo/wiki/Retrospectiva-Sprint-1)
