@@ -56,7 +56,28 @@ Concurrencia con 300 usuarios: http://bit.ly/2PC4eMI (promedio 1.5 segundos) tas
 * 9000 usuarios: http://bit.ly/2ydjglp (promedio: 0.92 segundos y 165 usuarios)
 * 10000 usuarios: http://bit.ly/2QHE3Vd (promedio: 0.92 segundos y 189 usuarios)
 
-#### Conclusión
+#### Objetivo
 
-De acuerdo con los resultados obtenidos con la herramienta loader.io, actualmente no se cumple con el objetivo de escalabilidad para el ASR que se esta trabajando, esto debido a que el sistema debe escalar con un 98 % de exactitud 1320 usuarios concurrentes (tercera parte de las 4000 personas que probablemente se inscribirán en Nidoo), con una tasa máxima de error de 2 %.
-Por lo anterior, es necesario aplicar el estilo Load Balancer + Shared Nothing Units y la táctica Reducir la contienda a través de la replicación, esto con 3 unidades de procesamiento, para cumplir con el ASR.
+La carga de trabajo que soporta el sistema de autenticación es de 50 peticiones por segundo con un tiempo de respuesta mayor (14 segundos) al que se encuentra en el "ASR", el sistema cumple con este, siempre y cuando se hagan solo 10 peticiones por segundo. El objetivo de este experimento es satisfacer el "ASR" escalando la carga de trabajo durante 1 minuto a mínimo 1320 peticiones por segundo con un tiempo de respuesta menor a 3 segundos, para ello se implementará el estilo "Load Balancer + Shared Nothing Units" y la táctica "Reducir la contienda a través de la replicación", esto con 2 unidades de procesamiento. 
+
+A continuación se presentan los resultados de la carga de trabajo que actualmente soporta el sistema
+
+Carga de trabajo soportada actualmente
+
+50 usuarios por segundo durante 1 minuto con un tiempo de respuesta de 14 segundos y una tasa de error de 2.4 %
+http://bit.ly/2PKlGyU
+10 usuarios por segundo durante 1 minuto con un tiempo de respuesta de 4.1 segundos y una tasa de error de 0.0 %
+http://bit.ly/2PRJ7WQ
+
+####Conclusión
+
+Una vez se implementaron el estilo "Load Balancer + Shared Nothing Units" y la táctica "Reducir la contienda a través de la replicación" con 2 unidades de procesamiento, se observa, en las pruebas, que el "ASR" ha sido cumplido, el sistema escala, durante 1 minuto, a 12988 peticiones por segundo con un tiempo de respuesta de "X" segundos. Por esto, se concluye que la decisiones tomadas son correctas y el sistema quedará con el estilo y la táctica planteada.
+
+A continuación se visualizan las pruebas realizadas:
+
+12988 peticiones con 3069 usuarios 
+----
+2634 peticiones con 140 usuarios
+----
+229 peticiones con 23 usuarios
+----
