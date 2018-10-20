@@ -64,9 +64,9 @@ A continuación se presentan los resultados de la carga de trabajo que actualmen
 
 Carga de trabajo soportada actualmente
 
-50 usuarios por segundo durante 1 minuto con un tiempo de respuesta de 14 segundos y una tasa de error de 2.4 %
+* 50 usuarios por segundo durante 1 minuto con un tiempo de respuesta de 14 segundos y una tasa de error de 2.4 %
 http://bit.ly/2PKlGyU
-10 usuarios por segundo durante 1 minuto con un tiempo de respuesta de 4.1 segundos y una tasa de error de 0.0 %
+* 10 usuarios por segundo durante 1 minuto con un tiempo de respuesta de 4.1 segundos y una tasa de error de 0.0 %
 http://bit.ly/2PRJ7WQ
 
 ####Conclusión
@@ -75,9 +75,9 @@ Una vez se implementaron el estilo "Load Balancer + Shared Nothing Units" y la t
 
 A continuación se visualizan las pruebas realizadas:
 
-12988 peticiones con 3069 usuarios 
+* 12988 peticiones con 3069 usuarios 
 ----
-2634 peticiones con 140 usuarios
+* 2634 peticiones con 140 usuarios
 ----
-229 peticiones con 23 usuarios
+* 229 peticiones con 23 usuarios
 ----
